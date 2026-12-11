@@ -1,4 +1,4 @@
-{
+  {
   "firestore": {
     "database": "(default)",
     "location": "nam5",
@@ -9,6 +9,4 @@
     "providers": {
       "anonymous": true,
       "emailPassword": true
-    }
-  }
-}
+    }}}
